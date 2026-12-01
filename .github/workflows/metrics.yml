@@ -1,4 +1,3 @@
-
 name: Metrics
 
 on:
@@ -38,5 +37,8 @@ jobs:
           plugin_languages_ignored: >-
             html, css, tex, less, dockerfile,
             makefile, cmake, shell, tsx
+
+          plugin_languages_analysis_timeout: 30
+          plugin_languages_analysis_timeout_repositories: 15
 
           commits_authoring: Zerik-Official
